@@ -1,0 +1,11 @@
+유리 위에서부터 [MgF2 120 nm / ZnS 60 nm] 쌍을 6회 반복한 다층막의 수직 입사 반사·투과 스펙트럼과 D65 표준광원 아래 반사·투과광 색을 실제 계산해 주세요. 패키지 준비부터 코드 실행, plotnine 그래프, 색도도, 검증까지 진행하세요.
+
+1. 저장소 루트 README.md, exercises/multilayer-colour/README.md와 그 inputs/의 stack.json·layers_incident_order.csv, data/optical_constants/README.md·materials_360_830nm.csv, docs/plotting.md를 먼저 읽으세요. 상위 폴더나 강사용 정답은 읽지 마세요.
+2. 현재 저장소 .venv에 requirements.txt를 설치하고 tmm-fast==0.3.0, plotnine==0.15.9, colour-science==0.4.7을 확인하세요. Python 3.12를 권장합니다. 시스템/Hermes 환경을 변경하거나 sudo를 쓰지 마세요. CPU로 계산하며 실패하면 오류를 숨기지 마세요.
+3. 공기에서 코팅 표면으로 입사하므로 입력 순서는 air / [ZnS 60 nm / MgF2 120 nm]×6 / BK7입니다. 유한층 12개, 경계 매질 포함 14개인지 확인하세요. MgF2 ordinary scalar 근사, ZnS 흡수 보존, 반무한 무흡수 BK7과 기판 뒷면 제외를 지키세요. 이것은 유리 뒷면을 나온 빛의 계산이 아닙니다.
+4. tmm_fast.coh_tmm의 두께·파장은 m, 각도는 rad, 배열은 [stack,layer,wavelength]입니다. 360–830 nm를 1 nm 간격으로 계산해 색 적분에 쓰고 스펙트럼 주 그림은 380–780 nm로 표시하세요. s,p 각각 계산해 정상 입사 동등성을 확인하고 평균하세요. R/T는 전력 계수를 사용하고 T를 abs(t)**2로 대체하지 마세요.
+5. colour-science의 CIE 1931 2도 관찰자와 D65를 같은 격자로 맞추세요. 반사 SPD=D65*R, 투과 SPD=D65*T이고 공통 K=100/적분(D65*ybar)로 XYZ를 계산한 뒤 xyY를 구하세요. D65를 두 번 곱하지 말고 각 출력 Y를 따로 100으로 맞추지 마세요. 입사 D65도 계산해 Y=100과 백색점을 검사하세요. XYZ/100을 sRGB로 변환하고 원래 값, 표시용 클리핑 값, gamut 여부를 남기세요.
+6. 모든 그래프를 plotnine 0.15.9로 작성하세요. pyplot 직접 호출이나 colour.plotting으로 대체하지 마세요. R/T 스펙트럼, CIE 1931 xy 스펙트럼 궤적+보라색 연결선+D65 백색점+반사/투과 점, 밝기를 보존한 색상 견본을 각각 PNG/SVG로 저장하세요. xy 도표는 동일 축척이고 점과 라벨이 읽혀야 합니다.
+7. 원본 입력은 보존하고 outputs/multilayer-colour/에 spectra.csv, colours.csv, figs/spectra.png·svg, figs/cie1931_xy.png·svg, figs/colour_swatches.png·svg, simulation.py, summary.md, verification.json, reproducibility.txt를 생성하세요. 이미 출력 폴더가 있으면 그 안에 run-실제실행시각/을 사용하세요. simulation.py를 실제 실행해 산출물을 만드세요.
+8. 유한값, 층/두께, s=p, R/T 범위와 A=1-R-T>=0을 허용오차와 함께 검사하세요. ZnS k가 있으므로 R+T=1을 강요하지 말고, k=0 대조에서만 에너지 보존을 검사하세요. 공기/BK7 단일 계면이 Fresnel 식과 일치하는지도 확인하세요. CSV와 그림 값, SVG 벡터 여부, 그림 잘림을 확인하고 시각 검사를 못 했으면 밝히세요.
+9. 마지막 응답에는 실제 파일 경로, 반사/투과 xyY와 색상 견본, 구조/광학상수 가정, 실제 수행한 검사와 미수행 검사를 짧게 적으세요. 모니터 견본은 근사이며 실제 제작·측정 결과라고 표현하지 마세요.

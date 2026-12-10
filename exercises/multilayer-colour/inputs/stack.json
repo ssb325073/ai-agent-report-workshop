@@ -1,0 +1,53 @@
+{
+  "task": "coherent planar multilayer, simulation not measurement",
+  "deposition_order_from_substrate": {
+    "substrate": "BK7",
+    "pair": [
+      {
+        "material": "MgF2",
+        "thickness_nm": 120
+      },
+      {
+        "material": "ZnS",
+        "thickness_nm": 60
+      }
+    ],
+    "repeats": 6
+  },
+  "incidence": {
+    "medium": "air",
+    "n": 1.0,
+    "angle_deg": 0,
+    "direction": "air to coating to substrate"
+  },
+  "incident_order_pair": [
+    {
+      "material": "ZnS",
+      "thickness_nm": 60
+    },
+    {
+      "material": "MgF2",
+      "thickness_nm": 120
+    }
+  ],
+  "finite_layer_count": 12,
+  "exit_medium": "semi-infinite lossless BK7; no rear face",
+  "calculation_wavelength_nm": {
+    "start": 360,
+    "stop": 830,
+    "step": 1
+  },
+  "display_spectrum_nm": [
+    380,
+    780
+  ],
+  "colour": {
+    "illuminant": "D65",
+    "observer": "CIE 1931 2 Degree Standard Observer",
+    "normalization": "common incident D65 Y=100; never normalize each output separately"
+  },
+  "solver": "tmm-fast==0.3.0, CPU complex128",
+  "plotting": "plotnine==0.15.9",
+  "materials": "data/optical_constants/materials_360_830nm.csv",
+  "transmission_definition": "power entering semi-infinite BK7, not emerging from a finite glass plate"
+}

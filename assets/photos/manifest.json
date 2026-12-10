@@ -1,0 +1,26 @@
+[
+  {
+    "file": "assets/photos/ellipsometer.jpg",
+    "title": "File:FZU AV CR Spectroscopic Ellipsometer A.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:FZU_AV_CR_Spectroscopic_Ellipsometer_A.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/FZU_AV_CR_Spectroscopic_Ellipsometer_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "artist": "Mojmir Churavy",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "The M-2000 spectroscopic ellipsometer from the American company J.A. Woollam, which is used for the precise characterization of thin films. The instrument measures the change in light polarization as it reflects off the sample. It is used to determine the thickness of thin films, their refractive index, and other optical properties.",
+    "changes": "None; original downloaded bytes",
+    "sha256": "64f8cf1b13733004ec21f14c0e64ad1ccd97fccb2c571166956d6aae9d0e37ee"
+  },
+  {
+    "file": "assets/photos/integrating-sphere.jpg",
+    "title": "File:Commercial Integrating Sphere.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Commercial_Integrating_Sphere.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Commercial_Integrating_Sphere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "artist": "Electro Optical Industries Uploaded by The Lamb of God at en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Picture of a commercial integrating sphere",
+    "changes": "None; original downloaded bytes",
+    "sha256": "6a9ed7158a06c967533ae30f5d0595ae82733bc65b3cda2631a5bfc62e3cc5f9"
+  }
+]

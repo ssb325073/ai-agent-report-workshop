@@ -1,0 +1,30 @@
+[
+  {
+    "material": "MgF2",
+    "file": "MgF2.yml",
+    "source_url": "https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/MgF2/nk/Dodge-o.yml",
+    "revision": "e6d15e364f70de1cad8a96a20f75689f2fba8b21",
+    "sha256": "86f453a855b8eadc7890dc75674f43de1c31d700b375d3cdd81377b143865338"
+  },
+  {
+    "material": "ZnS",
+    "file": "ZnS.yml",
+    "source_url": "https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/ZnS/nk/Querry.yml",
+    "revision": "e6d15e364f70de1cad8a96a20f75689f2fba8b21",
+    "sha256": "5c0c69fc26e63a73bf68c3725e06e55919a1ea986931097e88c33dafc0937a2b"
+  },
+  {
+    "material": "BK7",
+    "file": "BK7.yml",
+    "source_url": "https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/specs/schott/optical/N-BK7.yml",
+    "revision": "e6d15e364f70de1cad8a96a20f75689f2fba8b21",
+    "sha256": "87da400af68251beaeb605a85fb949483fa082c609a5b1d78b4823cb9f4f65b8"
+  },
+  {
+    "material": "fused_silica",
+    "file": "fused_silica.yml",
+    "source_url": "https://raw.githubusercontent.com/polyanskiy/refractiveindex.info-database/e6d15e364f70de1cad8a96a20f75689f2fba8b21/database/data/main/SiO2/nk/Malitson.yml",
+    "revision": "e6d15e364f70de1cad8a96a20f75689f2fba8b21",
+    "sha256": "c587670f397241ecb93a1af3279d6fe7ed67888e587e399074b0eab729c92b52"
+  }
+]
